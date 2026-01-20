@@ -1,0 +1,17 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: emi-service 
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/emi_db
+    username: root
+    password: zeeshan@123
+  
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    

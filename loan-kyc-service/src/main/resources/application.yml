@@ -1,0 +1,17 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: loan-kyc-service 
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/loan_kyc_db
+    username: root
+    password: zeeshan@123
+  
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    
